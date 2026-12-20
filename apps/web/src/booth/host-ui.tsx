@@ -58,7 +58,7 @@ export function Section({
   )
 }
 
-/** Hosts live inside the studio, so they use its buttons: yellow for the main action, outlined for the rest. */
+/** Use the Studio primary button for the main action and outlines for the rest. */
 export const inkButton = 'st-button is-dark'
 export const lineButton = 'st-button'
 

@@ -104,8 +104,8 @@
 
 .info-form input:focus-visible,
 .info-form textarea:focus-visible {
-  outline: 3px solid #ffe17a;
-  outline-offset: 1px;
+  outline: 3px solid var(--hb-ink);
+  outline-offset: 3px;
 }
 
 .info-topics {
@@ -127,8 +127,8 @@
 }
 
 .info-topics label.is-on {
-  background: #ffe17a;
-  box-shadow: 3px 3px 0 var(--hb-ink);
+  background: var(--pichy-ice);
+  box-shadow: var(--premiere-shadow);
 }
 
 .info-topics input {

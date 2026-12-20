@@ -1,16 +1,11 @@
 @import "./fonts.css";
 
-.premiere-site {
-  --hb-paper: #fff;
-  --hb-ink: #171717;
-  --hb-soft: #4d4d4d;
-  --hb-line: #e3e2df;
-  --hb-sand: #efebfa;
+.site.premiere-site {
   --hb-terra: var(--hb-ink);
   --hb-body: "Titip Nunito", system-ui, sans-serif;
   --premiere-display: "Titip DynaPuff", var(--hb-body);
-  --premiere-yellow: #ffe17a;
   --premiere-shadow: 3px 4px 0 var(--hb-ink);
+  background: var(--hb-canvas);
 }
 
 .premiere-site .wordmark {
@@ -30,7 +25,7 @@
 
 .premiere-site .album-language button[aria-pressed="true"] {
   background: var(--hb-ink);
-  color: var(--hb-paper);
+  color: var(--pichy-cream);
 }
 
 .premiere-site .site-button.is-small {
@@ -69,7 +64,7 @@
 }
 
 .premiere-site :is(button, a, summary):focus-visible {
-  outline: 3px solid currentColor;
+  outline: 3px solid var(--hb-ink);
   outline-offset: 4px;
 }
 
@@ -98,10 +93,4 @@
 
 .premiere-catalog .theme-card .site-button {
   border-width: 2px;
-}
-
-.premiere-catalog .theme-card-actions .site-button.is-dark {
-  background: var(--premiere-yellow);
-  color: var(--hb-ink);
-  box-shadow: var(--premiere-shadow);
 }

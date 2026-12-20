@@ -1,11 +1,11 @@
 /* Tokens for the flat-isometric illustrations. --k is panel px / 380, set from script. */
 .iso-panel {
   --k: 1;
-  --iso-ink: #171717;
+  --iso-ink: var(--pichy-navy);
   --iso-paper: #fff;
-  --iso-g1: #efebfa;
-  --iso-g2: #d9d0f3;
-  --iso-card: #ffe17a;
+  --iso-g1: var(--pichy-cream);
+  --iso-g2: #9bbfd5;
+  --iso-card: var(--pichy-ice);
   margin: 0;
   aspect-ratio: 1;
   width: 100%;
@@ -108,11 +108,11 @@
   gap: 12px;
   width: min(360px, calc(100vw - 24px));
   padding: 8px 18px 8px 8px;
-  border: 2px solid #171717;
+  border: 2px solid var(--pichy-navy);
   border-radius: 20px;
   background: #fff;
-  box-shadow: 4px 4px 0 #171717;
-  color: #171717;
+  box-shadow: 4px 4px 0 var(--pichy-navy);
+  color: var(--pichy-navy);
   font: 700 15px / 1.35 var(--hb-body, system-ui);
   transform: translateX(-50%);
   animation: iso-moment-in 0.32s cubic-bezier(0.2, 1.4, 0.4, 1);
@@ -122,7 +122,7 @@
   flex: none;
   width: 96px;
   border-radius: 14px;
-  background: #efebfa;
+  background: var(--pichy-tint);
 }
 .iso-moment p {
   margin: 0;

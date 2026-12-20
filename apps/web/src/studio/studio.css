@@ -2,30 +2,19 @@
 
 /* Studio, onboarding and dashboard */
 
-/* Same tokens as the homepage (.premiere-site), so the studio feels like the same product. */
-:is(.st, .ob, .dash, .st-empty-page) {
-  --hb-paper: #fff;
-  --hb-ink: #171717;
-  --hb-soft: #4d4d4d;
-  --hb-faint: #6b6965;
-  --hb-line: #e3e2df;
-  --hb-sand: #efebfa;
-  --border: var(--hb-line);
+:is(.st, .ob, .ob-done, main.dash, .st-empty-page) {
   --hb-body: "Titip Nunito", system-ui, sans-serif;
   --hb-display: "Titip DynaPuff", "Titip Nunito", system-ui, sans-serif;
-  --st-line-strong: #cfcdc8;
-  --st-sand-deep: #e0d9f5;
-  --st-yellow: #ffe17a;
-  /* Text on yellow stays black in both themes. */
-  --st-on-yellow: #171717;
+  --st-line-strong: var(--input);
+  --st-sand-deep: var(--pichy-ice);
+  --st-accent: #397393;
   --st-shadow-color: var(--hb-ink);
   --st-shadow: 3px 4px 0 var(--st-shadow-color);
-  --st-glass: var(--st-glass);
-  --st-focus: var(--st-focus);
+  --st-glass: color-mix(in srgb, var(--hb-paper) 96%, transparent);
   --st-knob: #fff;
-  --st-drag: var(--st-drag);
-  --st-grip: #a9a6a0;
-  --st-warn-text: #b4581a;
+  --st-drag: var(--pichy-ice);
+  --st-grip: #707f98;
+  --st-warn-text: #97480f;
   --st-missing-bg: #fdf0de;
   --st-green-bg: #dcebd3;
   --st-green-fg: #2f5d34;
@@ -39,21 +28,21 @@
    The dashboard and onboarding reuse light homepage parts, so they stay light. */
 .dark :is(.st, .st-empty-page) {
   color-scheme: dark;
-  --hb-paper: #221f2b;
-  --hb-ink: #f4f1ea;
-  --hb-soft: #cfcad9;
-  --hb-faint: #a7a2b5;
-  --hb-line: #3a3548;
-  --hb-sand: #15131b;
+  --hb-canvas: var(--pichy-night);
+  --hb-paper: var(--pichy-navy);
+  --hb-ink: var(--pichy-cream);
+  --hb-soft: var(--pichy-night-muted);
+  --hb-faint: #b3c3d9;
+  --hb-line: var(--pichy-night-line);
+  --hb-sand: var(--pichy-night-tint);
   --hb-terra: #f0896f;
-  --st-line-strong: #565068;
-  --st-sand-deep: #312c40;
+  --input: var(--pichy-night-field);
+  --st-sand-deep: #354a6c;
+  --st-accent: var(--pichy-ice);
   --st-shadow-color: #000;
-  --st-glass: rgb(34 31 43 / 0.96);
-  --st-focus: rgb(255 255 255 / 0.14);
-  --st-knob: #f4f1ea;
-  --st-drag: #3b3551;
-  --st-grip: #7a748b;
+  --st-knob: var(--pichy-cream);
+  --st-drag: #597899;
+  --st-grip: #98adc8;
   --st-warn-text: #f2a466;
   --st-missing-bg: #3a2a17;
   --st-green-bg: #203a25;
@@ -67,8 +56,7 @@
 .st {
   display: flex;
   min-height: 100dvh;
-  background: var(--hb-sand);
-  color: var(--hb-ink);
+  background: var(--hb-canvas);
   font-family: var(--hb-body);
 }
 .st-muted {
@@ -144,7 +132,7 @@
 }
 .st-button:focus-visible,
 .st-icon-button:focus-visible {
-  outline: 3px solid color-mix(in srgb, var(--hb-ink) 35%, transparent);
+  outline: 3px solid var(--st-accent);
   outline-offset: 2px;
 }
 .st-button:active:not(:disabled) {
@@ -155,11 +143,11 @@
   opacity: 0.45;
   cursor: not-allowed;
 }
-/* The main action of a screen: yellow with a hard shadow, like "Buat undangan" on the homepage. */
+/* The primary action keeps navy text on ice blue in both modes. */
 .st-button.is-dark {
   border-color: var(--hb-ink);
-  background: var(--st-yellow);
-  color: var(--st-on-yellow);
+  background: var(--pichy-ice);
+  color: var(--pichy-navy);
   box-shadow: var(--st-shadow);
 }
 .st-button.is-dark:hover:not(:disabled) {
@@ -243,7 +231,7 @@
 .st-input:focus {
   border-color: var(--hb-ink);
   outline: 0;
-  box-shadow: 0 0 0 3px var(--st-focus);
+  box-shadow: 0 0 0 3px var(--st-accent);
 }
 .st-input.is-auto {
   width: auto;
@@ -441,7 +429,8 @@ textarea.st-input {
   cursor: pointer;
 }
 .st-avatar.is-guest {
-  background: var(--st-line-strong);
+  background: var(--st-sand-deep);
+  color: var(--hb-ink);
 }
 .st-main {
   flex: 1;
@@ -485,7 +474,7 @@ textarea.st-input {
 }
 .st-save.is-saving::before,
 .st-save.is-unsaved::before {
-  background: var(--hb-kunyit);
+  background: var(--st-warn-text);
 }
 .st-save.is-error::before {
   background: var(--hb-terra);
@@ -627,7 +616,7 @@ button.st-section {
   z-index: 2;
   outline: 2px solid var(--hb-ink);
   background: var(--hb-paper);
-  /* Lifted like an isometric slab: a lilac edge and an ink shadow. */
+  /* A blue edge and a hard shadow lift the section while dragging. */
   box-shadow:
     1px 1px 0 var(--st-drag),
     2px 2px 0 var(--st-drag),
@@ -977,8 +966,8 @@ button.st-section {
 }
 .st-theme.is-on {
   border: 2px solid var(--hb-ink);
-  background: var(--st-yellow);
-  color: var(--st-on-yellow);
+  background: var(--pichy-ice);
+  color: var(--pichy-navy);
   box-shadow: var(--st-shadow);
 }
 .st-theme-art {
@@ -1176,7 +1165,7 @@ button.st-section {
   display: grid;
   place-items: center;
   padding: 16px;
-  background: rgb(28 26 22 / 0.45);
+  background: rgb(17 23 43 / 0.55);
   backdrop-filter: blur(3px);
 }
 .st-dialog {
@@ -1189,6 +1178,7 @@ button.st-section {
   padding: 24px;
   border-radius: 26px;
   background: var(--hb-paper);
+  color: var(--hb-ink);
   box-shadow: 0 30px 80px rgb(0 0 0 / 0.3);
 }
 /* A tall dialog scrolls instead of squeezing its buttons and fields. */
@@ -1375,7 +1365,7 @@ button.st-section {
   display: flex;
   flex-direction: column;
   min-height: 100dvh;
-  background: var(--hb-paper);
+  background: var(--hb-canvas);
   font-family: var(--hb-body);
   color: var(--hb-ink);
 }
@@ -1536,7 +1526,7 @@ button.st-section {
   gap: 18px;
   min-height: 100dvh;
   padding: 24px;
-  background: var(--hb-paper);
+  background: var(--hb-canvas);
   text-align: center;
 }
 .ob-done h1 {
@@ -1697,7 +1687,7 @@ button.st-section {
   background: transparent;
 }
 .st-modal::backdrop {
-  background: rgb(28 26 22 / 0.45);
+  background: rgb(17 23 43 / 0.55);
   backdrop-filter: blur(3px);
 }
 .st-modal:modal {
@@ -1815,7 +1805,7 @@ button.st-section {
 .st-keep-bar span {
   display: block;
   height: 100%;
-  background: var(--st-yellow);
+  background: var(--st-accent);
 }
 .st-more {
   display: flex;
@@ -1961,8 +1951,8 @@ button.st-section.st-quick-row.is-on {
   height: 22px;
   border: 2px solid var(--hb-ink);
   border-radius: 50%;
-  background: var(--st-yellow);
-  color: var(--st-on-yellow);
+  background: var(--pichy-ice);
+  color: var(--pichy-navy);
   transform: translateY(-50%);
 }
 .st-quick-progress {
@@ -1989,7 +1979,7 @@ button.st-section.st-quick-row.is-on {
 .st-quick-meter span {
   display: block;
   height: 100%;
-  background: var(--st-yellow);
+  background: var(--st-accent);
   transition: width 0.3s ease;
 }
 .st-quick-group {

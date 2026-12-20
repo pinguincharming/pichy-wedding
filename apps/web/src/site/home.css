@@ -1,5 +1,5 @@
 .premiere-hero {
-  background: var(--hb-paper);
+  background: var(--hb-canvas);
   border-bottom: 1px solid var(--hb-line);
 }
 
@@ -109,7 +109,7 @@
   height: 0.5rem;
   border: 1.5px solid var(--hb-ink);
   border-radius: 50%;
-  background: #ffe17a;
+  background: var(--pichy-ice);
 }
 
 .premiere-pill svg {
@@ -117,13 +117,14 @@
 }
 
 .premiere-pill.is-accent {
-  background: var(--premiere-yellow);
+  background: var(--pichy-ice);
+  color: var(--pichy-navy);
   box-shadow: var(--premiere-shadow);
 }
 
 .premiere-pill.is-ink {
   background: var(--hb-ink);
-  color: var(--hb-paper);
+  color: var(--pichy-cream);
 }
 
 .premiere-pill.is-outline {
@@ -228,7 +229,7 @@
 .premiere-switch button[aria-pressed="true"] {
   border-color: var(--hb-ink);
   background: var(--hb-ink);
-  color: var(--hb-paper);
+  color: var(--pichy-cream);
 }
 
 .premiere-stage {
@@ -294,7 +295,7 @@
   background: #fbefde;
   border: 5px solid var(--hb-ink);
   border-radius: 1.55rem;
-  box-shadow: 8px 9px 0 #17171729;
+  box-shadow: 8px 9px 0 rgb(29 36 64 / 0.16);
   transform: rotate(-7deg);
 }
 
@@ -451,7 +452,7 @@
 
 .premiere-close {
   padding-block: clamp(2rem, 5vw, 4rem);
-  background: var(--hb-sand);
+  background: var(--pichy-ice);
   border-top: 1px solid var(--hb-line);
 }
 
@@ -518,8 +519,8 @@
   border-radius: 1.25rem;
   /* A faint isometric grid, the table the scenes in "Cara kerja" stand on. */
   background:
-    repeating-linear-gradient(30deg, #efebfa 0 1px, transparent 1px 26px),
-    repeating-linear-gradient(-30deg, #efebfa 0 1px, transparent 1px 26px), #fff;
+    repeating-linear-gradient(30deg, var(--hb-sand) 0 1px, transparent 1px 26px),
+    repeating-linear-gradient(-30deg, var(--hb-sand) 0 1px, transparent 1px 26px), var(--hb-paper);
   text-align: center;
 }
 
@@ -748,7 +749,7 @@
 }
 
 .premiere-theme-dialog::backdrop {
-  background: #17171788;
+  background: rgb(29 36 64 / 0.53);
 }
 
 .premiere-theme-dialog-head {

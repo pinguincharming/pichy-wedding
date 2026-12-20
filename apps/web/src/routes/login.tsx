@@ -62,7 +62,7 @@ function LoginPage() {
   const callbackFailed = new URLSearchParams(window.location.search).has('error')
 
   return (
-    <div className="flex min-h-dvh flex-col bg-paper px-4">
+    <div className="studio-login flex min-h-dvh flex-col bg-[var(--hb-canvas)] px-4">
       <header className="mx-auto flex w-full max-w-5xl items-center py-5">
         <Wordmark />
         <div className="ml-auto">
@@ -70,7 +70,7 @@ function LoginPage() {
         </div>
       </header>
       <main className="mx-auto mt-10 w-full max-w-sm flex-1">
-        <div className="rounded-[28px] border border-border bg-white p-7 shadow-[0_20px_50px_rgb(28_26_22/0.08)]">
+        <div className="rounded-[28px] border border-border bg-white p-7 shadow-[0_20px_50px_rgb(29_36_64/0.08)]">
           <h1 className="font-display text-3xl font-bold">{say('Masuk ke Studio', 'Sign in to Studio')}</h1>
           <p className="mt-2 text-sm text-soft">
             {(language === 'id' && alasan) ||
@@ -119,7 +119,7 @@ function LoginPage() {
                   <button
                     type="submit"
                     disabled={magicLink.isPending}
-                    className="h-12 w-full rounded-full bg-ink font-semibold text-white disabled:opacity-60"
+                    className="h-12 w-full rounded-full bg-ink font-semibold text-[var(--pichy-cream)] disabled:opacity-60"
                   >
                     {magicLink.isPending ? say('Mengirim…', 'Sending…') : say('Kirim link masuk', 'Send sign-in link')}
                   </button>

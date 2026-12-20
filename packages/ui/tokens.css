@@ -1,58 +1,62 @@
-/*
- * Personal brand tokens: black, yellow #FAFB03, white (Opini.id style).
- * Yellow is a fill with black text, never text on white (contrast 1.1:1).
- * Names follow shadcn/ui so its components pick these up directly.
- */
+/* Pichy colors shared by the site, Studio and shadcn components. */
 :root {
+  --pichy-navy: #1d2440;
+  --pichy-ice: #bfe3f2;
+  --pichy-cream: #fff4e0;
+  --pichy-bg: #f6f9fb;
+  --pichy-tint: #e4f2f8;
+  --pichy-line: #d5e0ea;
+  --pichy-field: #79819a;
+  --pichy-muted: #495369;
+  --pichy-faint: #59647a;
+  --pichy-night: #11172b;
+  --pichy-night-tint: #293654;
+  --pichy-night-line: #414f6d;
+  --pichy-night-field: #8193af;
+  --pichy-night-muted: #cad5e5;
   --radius: 0.625rem;
 
-  --background: #ffffff;
-  --foreground: #000000;
+  --background: var(--pichy-bg);
+  --foreground: var(--pichy-navy);
   --card: #ffffff;
-  --card-foreground: #000000;
+  --card-foreground: var(--pichy-navy);
   --popover: #ffffff;
-  --popover-foreground: #000000;
+  --popover-foreground: var(--pichy-navy);
 
-  --primary: #000000;
-  --primary-foreground: #ffffff;
-  --secondary: #ececec;
-  --secondary-foreground: #000000;
-  --muted: #ececec;
-  --muted-foreground: #444444;
-  --accent: #fafb03;
-  --accent-foreground: #000000;
+  --primary: var(--pichy-navy);
+  --primary-foreground: var(--pichy-cream);
+  --secondary: var(--pichy-tint);
+  --secondary-foreground: var(--pichy-navy);
+  --muted: var(--pichy-tint);
+  --muted-foreground: var(--pichy-muted);
+  --accent: var(--pichy-ice);
+  --accent-foreground: var(--pichy-navy);
   --destructive: #d92d20;
 
-  --border: #dfdfdf;
-  --input: #c4c4c4;
-  --ring: #000000;
-
-  --highlight: #fafb03;
-  --highlight-foreground: #000000;
+  --border: var(--pichy-line);
+  --input: var(--pichy-field);
+  --ring: var(--pichy-navy);
+  --highlight: var(--pichy-ice);
+  --highlight-foreground: var(--pichy-navy);
 }
 
 .dark {
-  --background: #000000;
-  --foreground: #ffffff;
-  --card: #111111;
-  --card-foreground: #ffffff;
-  --popover: #111111;
-  --popover-foreground: #ffffff;
+  --background: var(--pichy-night);
+  --foreground: var(--pichy-cream);
+  --card: var(--pichy-navy);
+  --card-foreground: var(--pichy-cream);
+  --popover: var(--pichy-navy);
+  --popover-foreground: var(--pichy-cream);
 
-  --primary: #fafb03;
-  --primary-foreground: #000000;
-  --secondary: #1a1a1a;
-  --secondary-foreground: #ffffff;
-  --muted: #1a1a1a;
-  --muted-foreground: #c4c4c4;
-  --accent: #fafb03;
-  --accent-foreground: #000000;
+  --primary: var(--pichy-ice);
+  --primary-foreground: var(--pichy-navy);
+  --secondary: var(--pichy-night-tint);
+  --secondary-foreground: var(--pichy-cream);
+  --muted: var(--pichy-night-tint);
+  --muted-foreground: var(--pichy-night-muted);
   --destructive: #f97066;
 
-  --border: #333333;
-  --input: #444444;
-  --ring: #fafb03;
-
-  --highlight: #fafb03;
-  --highlight-foreground: #000000;
+  --border: var(--pichy-night-line);
+  --input: var(--pichy-night-field);
+  --ring: var(--pichy-ice);
 }

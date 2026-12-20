@@ -165,4 +165,4 @@ Sign in stays passwordless (magic link or OAuth) because the free Workers plan a
 
 ## Brand
 
-The shadcn components use the Pinguin Charming tokens in `packages/ui/tokens.css`: black, yellow `#FAFB03`, and white. Yellow is only a fill behind black text, never text on white. The Pichy Wedding site, onboarding and Studio have their own look on top of that: white with lilac (`#efebfa`) as the second color, a warm yellow (`#ffe17a`) with a hard shadow for the main action of a screen, and the DynaPuff and Nunito fonts. That code is in `apps/web/src/site/` and `apps/web/src/studio/studio.css`.
+The site, onboarding and Studio share Pichy colors from `packages/ui/tokens.css`. Primary buttons use navy text (`#1d2440`) on ice blue (`#bfe3f2`) with a hard shadow. Dark Studio uses cream text (`#fff4e0`) on navy. Each invitation keeps its own theme colors.
