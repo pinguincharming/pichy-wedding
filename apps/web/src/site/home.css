@@ -1,5 +1,9 @@
+.premiere-home {
+  background: var(--hb-paper);
+}
+
 .premiere-hero {
-  background: var(--hb-canvas);
+  background: var(--pichy-tint);
   border-bottom: 1px solid var(--hb-line);
 }
 
@@ -416,7 +420,6 @@
 }
 
 .premiere-designs {
-  background: var(--hb-sand);
   border-block: 1px solid var(--hb-line);
 }
 
@@ -452,7 +455,6 @@
 
 .premiere-close {
   padding-block: clamp(2rem, 5vw, 4rem);
-  background: var(--pichy-ice);
   border-top: 1px solid var(--hb-line);
 }
 

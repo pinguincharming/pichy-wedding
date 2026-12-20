@@ -220,7 +220,7 @@ export function HomePage() {
   return (
     <div className="site premiere-site">
       <SiteNav />
-      <main>
+      <main className="premiere-home">
         <section className="premiere-hero">
           <div className="premiere-hero-content site-wrap">
             <div className="premiere-hero-copy">
